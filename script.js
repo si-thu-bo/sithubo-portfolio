@@ -47,7 +47,6 @@ document.querySelector('.modal-close').addEventListener('click', () => closeDial
 modal.addEventListener('click', e => { if (e.target === modal) closeDialog(modal); const button = e.target.closest('[data-image]'); if (button) { lightboxImage.src = button.dataset.image; lightboxImage.alt = button.dataset.alt; lightbox.showModal(); } });
 document.querySelector('.lightbox-close').addEventListener('click', () => closeDialog(lightbox));
 lightbox.addEventListener('click', e => { if (e.target === lightbox) closeDialog(lightbox); });
-document.querySelectorAll('[data-placeholder-link]').forEach(link => link.addEventListener('click', e => { e.preventDefault(); alert('Replace this placeholder with your profile URL in index.html.'); }));
 const menuToggle = document.querySelector('.menu-toggle'); const nav = document.querySelector('#site-nav');
 menuToggle.addEventListener('click', () => { const open = nav.classList.toggle('open'); menuToggle.setAttribute('aria-expanded', open); });
 nav.addEventListener('click', e => { if (e.target.matches('a')) { nav.classList.remove('open'); menuToggle.setAttribute('aria-expanded', 'false'); } });

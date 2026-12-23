@@ -25,6 +25,98 @@ nav{gap:34px}nav a{font-size:.64rem;letter-spacing:.1em;position:relative}nav a:
 .section-heading{margin-bottom:62px}.section-index{font-size:.59rem;color:var(--muted);opacity:.9}.heading-aside{font-size:.78rem;line-height:1.7}.skill-list{gap:10px;max-width:900px}.skill-list span{background:rgba(255,255,255,.025);padding:13px 17px;border-radius:2px;font-size:.82rem}.skill-list span:hover{background:rgba(111,231,255,.08)}
 .project-grid{gap:22px}.project-card{border-radius:3px;box-shadow:0 18px 50px rgba(0,0,0,.12);background:linear-gradient(150deg,rgba(20,48,73,.78),rgba(8,20,34,.94))}.project-card:hover{box-shadow:0 26px 70px rgba(0,0,0,.24)}.project-visual{height:280px;background:linear-gradient(135deg,#132f48,#071321);border-bottom:1px solid rgba(184,220,235,.1)}.project-visual img{object-fit:contain;padding:18px;background:linear-gradient(135deg,#122b43,#081321)}.project-visual:after{font-size:.49rem;bottom:10px;left:10px;opacity:.9}.project-body{padding:27px 28px 29px}.project-title{font-size:1.55rem;margin:9px 0 13px}.project-body p{font-size:.8rem;line-height:1.7;min-height:54px}.badges{margin:20px 0}.badge{font-size:.55rem;padding:5px 8px}.details-button{font-size:.61rem;letter-spacing:.06em}.details-button span{margin-left:8px}
 .timeline{padding-left:45px}.timeline article{padding-bottom:50px}.timeline h3{font-size:1.2rem}.contact-section{background:radial-gradient(circle at 80% 20%,rgba(30,101,130,.18),transparent 38%),linear-gradient(145deg,#0d2a3e,#071321)}.contact-panel>p{line-height:1.8}.email-link{font-size:clamp(1.2rem,2.5vw,2rem);border-bottom-color:rgba(111,231,255,.55)}.guide-section{padding:110px 0}.guide-steps details{padding:23px 0}summary{font-size:.9rem}footer{background:#06101c}
+.social-link{display:inline-flex;align-items:center;gap:6px}
+.social-link i{font-style:normal;color:var(--cyan)}
 .project-visual[data-source="cloudinary"]:after{display:none}
 .project-modal{border:1px solid var(--line-bright);box-shadow:var(--shadow);border-radius:4px}.modal-inner{padding:52px}.modal-header{padding-bottom:30px}.modal-section{padding:25px 0}.gallery button{border-radius:2px;transition:.25s}.gallery button:hover{border-color:var(--cyan);transform:translateY(-3px)}
 @media(max-width:760px){.section{padding:105px 0}.hero{padding:82px 0 65px}.hero-grid{gap:34px}.hero-signal{height:270px}.signal-ring{width:230px;height:230px}.hero-actions{gap:9px}.button{padding:13px 14px}.button span{margin-left:13px}.section-heading{margin-bottom:42px}.project-visual{height:245px}.project-body{padding:23px}.guide-section{padding:86px 0}.modal-inner{padding:36px 20px}}
+
+/* Mobile layout fixes — placed last so they override the desktop refinement layer */
+@media (max-width:760px){
+  .site-header nav{top:100%;gap:0;box-shadow:0 18px 40px rgba(0,0,0,.35)}
+  .nav-wrap{min-height:68px}
+  .menu-toggle{padding:10px;margin-right:-10px;cursor:pointer}
+  .menu-toggle span{transition:transform .2s ease,opacity .2s ease}
+  .menu-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+  .menu-toggle[aria-expanded="true"] span:nth-child(2){opacity:0}
+  .menu-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+  nav a{padding:12px 0;font-size:.72rem;line-height:1.4}
+
+  .section{padding:76px 0}
+  .hero{min-height:auto;padding:36px 0 44px}
+  .hero-grid{grid-template-columns:1fr;gap:30px}
+  .hero-signal{order:-1;height:252px}
+  .signal-ring{width:220px;height:220px}
+  .signal-core{width:88px;height:88px}
+  .signal-core span{font-size:1.05rem}
+  .signal-core small{font-size:.4rem;margin-top:3px;line-height:1.45}
+  .orbit{font-size:.52rem;padding:6px 8px;letter-spacing:.1em}
+  .orbit-a{top:10px;right:6px}
+  .orbit-b{bottom:10px;left:4px}
+  .orbit-c{top:50%;right:0}
+  h1{font-size:clamp(3.25rem,15vw,4.4rem);line-height:.92;letter-spacing:-.07em;margin:20px 0 24px}
+  .eyebrow{font-size:.58rem;letter-spacing:.17em}
+  .hero-lede{font-size:.96rem;line-height:1.8}
+  .hero-actions{gap:10px;margin-top:28px;flex-wrap:wrap}
+  .button{display:inline-flex;align-items:center;justify-content:center;gap:12px;padding:13px 16px;line-height:1.2}
+  .button span{margin-left:0;line-height:1}
+  .scroll-note{margin-top:34px;font-size:.52rem;letter-spacing:.12em}
+  .scroll-note .line{width:56px}
+
+  .two-col,.contact-grid,.guide-grid{grid-template-columns:1fr;gap:38px}
+  h2{font-size:clamp(2rem,9vw,2.65rem);line-height:1.03;letter-spacing:-.06em;margin:16px 0}
+  .section-heading{margin-bottom:34px}
+  .heading-aside{margin-top:12px;font-size:.78rem;line-height:1.7}
+  .section-copy{font-size:.95rem;line-height:1.85}
+  .award-note{margin-top:28px;padding-top:20px;gap:13px}
+  .award-mark{width:42px;height:42px;flex:0 0 42px}
+  .skill-list{gap:8px}
+  .skill-list span{padding:11px 14px;font-size:.8rem}
+
+  .project-grid{gap:16px}
+  .project-card:last-child{grid-column:auto}
+  .project-visual{height:215px}
+  .project-visual img{padding:12px}
+  .project-visual:after{bottom:8px;left:8px;font-size:.43rem;padding:4px 7px;letter-spacing:.05em}
+  .project-body{padding:22px 20px 24px}
+  .project-title{font-size:1.45rem;margin:7px 0 10px}
+  .project-body p{min-height:0;font-size:.82rem;line-height:1.7}
+  .badges{margin:16px 0}
+  .details-button{padding:8px 0;font-size:.63rem}
+
+  .timeline{padding-left:28px}
+  .timeline article{padding-bottom:34px}
+  .timeline article:last-child{padding-bottom:0}
+  .timeline-dot{left:-32.5px}
+  .timeline h3{font-size:1.1rem}
+
+  .email-link{display:inline-flex;align-items:center;gap:12px;font-size:clamp(1.12rem,5.5vw,1.55rem);margin-top:22px;max-width:100%;overflow-wrap:anywhere}
+  .email-link span{margin-left:0;font-size:.9rem}
+  .contact-panel{padding-top:0}
+  .contact-panel>p{font-size:.95rem;line-height:1.8}
+  .contact-details{grid-template-columns:1fr;gap:20px;margin-top:30px}
+  .contact-details a{font-size:.92rem;overflow-wrap:anywhere}
+  .contact-details span{gap:4px}
+  .social-link{display:inline-flex;align-items:center;gap:6px}
+  .social-link i{font-style:normal;color:var(--cyan)}
+
+  .guide-section{padding:72px 0}
+  .guide-intro{max-width:100%;margin-bottom:8px}
+  .guide-steps details{padding:18px 0}
+  summary{font-size:.88rem;line-height:1.45;display:flex;align-items:flex-start}
+  summary span{margin-right:14px;flex:0 0 auto}
+  details p{padding-left:0;margin-top:10px;font-size:.82rem;line-height:1.75;overflow-wrap:anywhere}
+
+  footer{padding:22px 0}
+  footer .shell{flex-direction:column;gap:8px}
+
+  .project-modal{width:calc(100% - 20px);max-height:calc(100vh - 24px)}
+  .modal-inner{padding:34px 18px 24px}
+  .modal-close,.lightbox-close{top:8px;right:10px;width:40px;height:40px;display:grid;place-items:center;font-size:1.7rem;line-height:1}
+  .lightbox-close{position:fixed;top:14px;right:14px;border-radius:50%;background:rgba(7,17,31,.92);border:1px solid var(--line-bright);color:var(--text);z-index:10}
+  .modal-header{padding-bottom:22px;margin-bottom:18px}
+  .modal-header h2{font-size:1.9rem}
+  .modal-section{padding:20px 0}
+  .gallery{grid-template-columns:repeat(3,1fr);gap:8px}
+  .gallery button{aspect-ratio:1/1.05}
+}

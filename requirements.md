@@ -10,5 +10,5 @@
 - Unknown details must remain visibly editable placeholders; no invented feature claims.
 - projects.js owns coverImage and screenshots local-file mappings; cloudinary-links.js is the single place to paste Cloudinary secure URLs, with automatic local preview fallback while a slot is empty.
 - Images require descriptive alt text, lazy loading, preserved aspect ratio, and lightbox previews.
-- Contact placeholders must remain [YOUR GITHUB] and [YOUR LINKEDIN].
+- Contact shows phone, email, and GitHub link (https://github.com/si-thu-bo); LinkedIn placeholder removed.
 - Include SEO metadata, semantic markup, keyboard-accessible controls, and deployment guidance.
