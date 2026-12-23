@@ -1,0 +1,7 @@
+# Local-only files — not needed on the deployed site
+.DS_Store
+.manus/
+*.md
+manus-routes.json
+public/manus-routes.json
+.vercel/
