@@ -26,58 +26,58 @@
 const CLOUDINARY_LINKS = {
   // ── 01. Animal Census ───────────────────────────────────────────────────
   'animal-census': {
-    '7.png': 'https://res.cloudinary.com/aynvhoz6/image/upload/v1798025093/7.png',   // Cover + gallery screenshot 7
-    '1.jpeg': 'https://res.cloudinary.com/aynvhoz6/image/upload/v1798025085/1.jpg',  // Gallery screenshot 1
-    '2.jpeg': 'https://res.cloudinary.com/aynvhoz6/image/upload/v1798025086/2.jpg',  // Gallery screenshot 2
-    '3.jpeg': 'https://res.cloudinary.com/aynvhoz6/image/upload/v1798025086/3.jpg',  // Gallery screenshot 3
-    '4.jpeg': 'https://res.cloudinary.com/aynvhoz6/image/upload/v1798025086/4.jpg',  // Gallery screenshot 4
-    '5.jpeg': 'https://res.cloudinary.com/aynvhoz6/image/upload/v1798025086/5.jpg',  // Gallery screenshot 5
-    '6.jpeg': 'https://res.cloudinary.com/aynvhoz6/image/upload/v1798025086/6.jpg',  // Gallery screenshot 6
-    '8.jpeg': 'https://res.cloudinary.com/aynvhoz6/image/upload/v1798025086/7.png',  // Gallery screenshot 8
-    '9.jpeg': 'https://res.cloudinary.com/aynvhoz6/image/upload/v1798025086/9.jpg'   // Gallery screenshot 9
+    '7.png': '',   // Cover + gallery screenshot 7
+    '1.jpeg': '',  // Gallery screenshot 1
+    '2.jpeg': '',  // Gallery screenshot 2
+    '3.jpeg': '',  // Gallery screenshot 3
+    '4.jpeg': '',  // Gallery screenshot 4
+    '5.jpeg': '',  // Gallery screenshot 5
+    '6.jpeg': '',  // Gallery screenshot 6
+    '8.jpeg': '',  // Gallery screenshot 8
+    '9.jpeg': ''   // Gallery screenshot 9
   },
 
   // ── 02. Football App ────────────────────────────────────────────────────
   'football-app': {
-    '1.png': 'https://res.cloudinary.com/aynvhoz6/image/upload/v1798025035/1.png',   // Cover + gallery screenshot 1
-    '2.png': 'https://res.cloudinary.com/aynvhoz6/image/upload/v1798025035/2.png',   // Gallery screenshot 2
-    '3.png': 'https://res.cloudinary.com/aynvhoz6/image/upload/v1798025035/3.png',   // Gallery screenshot 3
-    '4.png': 'https://res.cloudinary.com/aynvhoz6/image/upload/v1798025035/4.png',   // Gallery screenshot 4
-    '5.png': 'https://res.cloudinary.com/aynvhoz6/image/upload/v1798025035/5.png'    // Gallery screenshot 5
+    '1.png': '',   // Cover + gallery screenshot 1
+    '2.png': '',   // Gallery screenshot 2
+    '3.png': '',   // Gallery screenshot 3
+    '4.png': '',   // Gallery screenshot 4
+    '5.png': ''    // Gallery screenshot 5
   },
 
   // ── 03. POS Management System ───────────────────────────────────────────
   'pos-management-system': {
-    '1.jpg': 'https://res.cloudinary.com/aynvhoz6/image/upload/v1798024964/1.jpg',   // Cover + gallery screenshot 1
-    '2.jpg': 'https://res.cloudinary.com/aynvhoz6/image/upload/v1798024965/2.jpg',   // Gallery screenshot 2
-    '3.jpg': 'https://res.cloudinary.com/aynvhoz6/image/upload/v1798024965/3.jpg',   // Gallery screenshot 3
-    '4.jpg': 'https://res.cloudinary.com/aynvhoz6/image/upload/v1798024965/4.jpg',   // Gallery screenshot 4
-    '5.jpg': 'https://res.cloudinary.com/aynvhoz6/image/upload/v1798024965/5.jpg',   // Gallery screenshot 5
-    '6.jpg': 'https://res.cloudinary.com/aynvhoz6/image/upload/v1798024965/6.jpg'    // Gallery screenshot 6
+    '1.jpg': '',   // Cover + gallery screenshot 1
+    '2.jpg': '',   // Gallery screenshot 2
+    '3.jpg': '',   // Gallery screenshot 3
+    '4.jpg': '',   // Gallery screenshot 4
+    '5.jpg': '',   // Gallery screenshot 5
+    '6.jpg': ''    // Gallery screenshot 6
   },
 
   // ── 04. Phone Search App ────────────────────────────────────────────────
   'phone-search-app': {
-    'home.jpg': 'https://res.cloudinary.com/aynvhoz6/image/upload/v1798023699/home.jpg',  // Cover + gallery screenshot 1
-    '1.png': 'https://res.cloudinary.com/aynvhoz6/image/upload/v1798024893/1.png',     // Gallery screenshot 2
-    '2.png': 'https://res.cloudinary.com/aynvhoz6/image/upload/v1798024895/2.png',     // Gallery screenshot 3
-    '3.png': 'https://res.cloudinary.com/aynvhoz6/image/upload/v1798024895/3.png',     // Gallery screenshot 4
-    '4.png': 'https://res.cloudinary.com/aynvhoz6/image/upload/v1798024895/4.png',     // Gallery screenshot 5
-    '5.png': 'https://res.cloudinary.com/aynvhoz6/image/upload/v1798024895/5.png',     // Gallery screenshot 6
-    '6.png': 'https://res.cloudinary.com/aynvhoz6/image/upload/v1798024895/6.png',     // Gallery screenshot 7
-    '7.png': 'https://res.cloudinary.com/aynvhoz6/image/upload/v1798024895/7.png'      // Gallery screenshot 8
+    'home.jpg': '',  // Cover + gallery screenshot 1
+    '1.png': '',     // Gallery screenshot 2
+    '2.png': '',     // Gallery screenshot 3
+    '3.png': '',     // Gallery screenshot 4
+    '4.png': '',     // Gallery screenshot 5
+    '5.png': '',     // Gallery screenshot 6
+    '6.png': '',     // Gallery screenshot 7
+    '7.png': ''      // Gallery screenshot 8
   },
 
   // ── 05. 2D ──────────────────────────────────────────────────────────────
   '2d': {
-    '1.jpg': 'https://res.cloudinary.com/aynvhoz6/image/upload/v1798024347/1.jpg',   // Cover + gallery screenshot 1
-    '2.jpg': 'https://res.cloudinary.com/aynvhoz6/image/upload/v1798024347/2.jpg',   // Gallery screenshot 2
-    '3.jpg': 'https://res.cloudinary.com/aynvhoz6/image/upload/v1798024347/3.jpg',   // Gallery screenshot 3
-    '4.jpg': 'https://res.cloudinary.com/aynvhoz6/image/upload/v1798024347/4.jpg',   // Gallery screenshot 4
-    '5.jpg': 'https://res.cloudinary.com/aynvhoz6/image/upload/v1798024347/5.jpg',   // Gallery screenshot 5
-    '6.jpg': 'https://res.cloudinary.com/aynvhoz6/image/upload/v1798024347/6.jpg',   // Gallery screenshot 6
-    '7.jpg': 'https://res.cloudinary.com/aynvhoz6/image/upload/v1798024347/7.jpg',   // Gallery screenshot 7
-    '8.jpg': 'https://res.cloudinary.com/aynvhoz6/image/upload/v1798024347/8.jpg',   // Gallery screenshot 8
-    '9.jpg': 'https://res.cloudinary.com/aynvhoz6/image/upload/v1798024347/9.jpg'    // Gallery screenshot 9
+    '1.jpg': '',   // Cover + gallery screenshot 1
+    '2.jpg': '',   // Gallery screenshot 2
+    '3.jpg': '',   // Gallery screenshot 3
+    '4.jpg': '',   // Gallery screenshot 4
+    '5.jpg': '',   // Gallery screenshot 5
+    '6.jpg': '',   // Gallery screenshot 6
+    '7.jpg': '',   // Gallery screenshot 7
+    '8.jpg': '',   // Gallery screenshot 8
+    '9.jpg': ''    // Gallery screenshot 9
   }
 };
